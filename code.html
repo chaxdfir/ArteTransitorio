@@ -1,0 +1,539 @@
+<!DOCTYPE html><html class="dark" lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<meta content="web_standard" name="shell-type">
+<title>CyberSecTools — Plataforma Integral de Ciberseguridad</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&amp;family=Inter:wght@300;400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        background-color: #0c0e13;
+        color: #e2e8f0;
+      }
+      body {
+        overscroll-behavior: none;
+      }
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0c0e13;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #1e2638;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #d4af37;
+      }
+    }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "obsidian-950": "#08090d",
+            "obsidian-900": "#0c0e13",
+            "obsidian-850": "#111318",
+            "obsidian-800": "#1a1b21",
+            "obsidian-750": "#22242c",
+            "obsidian-border": "rgba(255, 255, 255, 0.08)",
+            "obsidian-border-hover": "rgba(212, 175, 55, 0.3)",
+            "gold-light": "#fbbf24",
+            "gold-primary": "#d4af37",
+            "gold-dark": "#b45309",
+            "gold-border": "#ca8a04",
+            "gold-glow": "rgba(212, 175, 55, 0.15)",
+            "cyber-blue": "#2563eb",
+            "cyber-cyan": "#38bdf8",
+            "titanium-light": "#e2e8f0",
+            "titanium-muted": "#94a3b8",
+            "titanium-dark": "#64748b"
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['Fira Code', 'monospace']
+          },
+          boxShadow: {
+            'gold-sm': '0 0 15px -3px rgba(212, 175, 55, 0.25)',
+            'gold-md': '0 0 25px -4px rgba(212, 175, 55, 0.35)',
+            'cyan-sm': '0 0 18px -3px rgba(56, 189, 248, 0.25)',
+            'obsidian-card': '0 10px 30px -10px rgba(0, 0, 0, 0.7)'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#0c0e13] font-sans text-titanium-light antialiased selection:bg-gold-primary selection:text-obsidian-950">
+<!-- ENCABEZADO / NAVEGACIÓN -->
+<header class="fixed top-0 w-full z-50 bg-[#0c0e13]/90 backdrop-blur-xl border-b border-white/5">
+<div class="max-w-7xl mx-auto h-20 px-6 lg:px-8 flex items-center justify-between">
+<!-- Marca / Logo -->
+<a class="flex items-center gap-3 group focus:outline-none" href="#inicio">
+<img alt="CyberSecTools Logo" class="h-9 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1We8CL09SIjKT_AvQak9G_0nl2BILDL8DrKKeXz9RazGUmS9RE7qQJoWy6MAuV1SmajdyMMW0Gs2hcVeGmn39Dt-zG_goJZOyAo3oTkMeywO4ZKiaG2dFjgeg8GjLIBPyXl4JB-7UcxMP-W0uAS1L1_yci54Um6yDgmQhydx4Au9SFsz7kmzF5T-n-h8iBxCMDxmDlLUXl66atRO_X5StfIrVIaV0xRxNlQwfTtG9I0eh6MA9kr_r9fgWwn">
+</a>
+<!-- Menú Enlaces -->
+<nav class="hidden md:flex items-center gap-8 text-sm font-medium tracking-wide">
+<a class="text-white hover:text-gold-light transition-colors relative py-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-gold-primary" href="#inicio">Inicio</a>
+<a class="text-titanium-muted hover:text-white transition-colors py-1" href="#plataforma">Plataforma</a>
+<a class="text-titanium-muted hover:text-white transition-colors py-1" href="#planes">Planes</a>
+<a class="text-titanium-muted hover:text-white transition-colors py-1" href="#contacto">Contacto</a>
+</nav>
+<!-- Acción Header -->
+<div class="flex items-center gap-4">
+<a class="hidden sm:inline-flex items-center justify-center px-6 py-2.5 rounded-full text-xs font-bold tracking-wider uppercase bg-gradient-to-r from-gold-primary via-gold-light to-gold-primary hover:brightness-110 text-obsidian-950 shadow-gold-sm hover:shadow-gold-md hover:scale-[1.02] active:scale-[0.98] transition-all duration-300" href="#planes">
+    Comenzar ahora
+  </a>
+<a class="p-2.5 rounded-full bg-obsidian-800 border border-white/10 hover:border-gold-primary/40 text-titanium-muted hover:text-gold-primary transition-all flex items-center justify-center" href="#contacto">
+<span class="material-symbols-outlined text-[20px]">shield_person</span>
+</a>
+</div>
+</div>
+</header>
+<main class="w-full pt-20 bg-[#0c0e13]">
+<!-- SECCIÓN 1: HERO CON CÓDIGO DORADO NÍTIDO VECTORIAL -->
+<section class="relative min-h-[calc(100vh-80px)] flex items-center justify-center px-6 lg:px-8 py-20 overflow-hidden" id="inicio">
+<!-- Glows ambientales de acento -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[480px] bg-gradient-to-br from-gold-primary/10 via-amber-600/5 to-transparent blur-[140px] pointer-events-none -z-10"></div>
+<div class="absolute top-1/4 right-5 w-72 h-72 bg-amber-500/10 blur-[100px] pointer-events-none -z-10"></div>
+<div class="absolute bottom-10 left-5 w-72 h-72 bg-cyber-cyan/10 blur-[100px] pointer-events-none -z-10"></div>
+<!-- FONDO DE CÓDIGO PURO HTML/CSS ULTRA NÍTIDO (VIBRANT GOLD/AMBER SYNTAX HIGHLIGHTING) -->
+<div class="absolute inset-0 overflow-hidden pointer-events-none z-0 select-none flex items-center justify-between px-4 sm:px-10 lg:px-16" style="opacity: 0.55; mask-image: radial-gradient(65% 55%, transparent 20%, black 85%);"><div class="w-full max-w-[1500px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-14 font-mono text-[11px] sm:text-[12px] md:text-[13px] leading-[1.75]"><div class="space-y-1 text-left opacity-90"><p class="text-[#ca8a04]"><span class="text-[#fbbf24] mr-2">01</span><span class="text-[#f59e0b] font-bold">use</span> <span class="text-amber-100 font-semibold">security_core::crypto::{Aes256Gcm, Nonce, Key};</span></p><p class="text-[#ca8a04]"><span class="text-[#fbbf24] mr-2">02</span><span class="text-[#f59e0b] font-bold">use</span> <span class="text-amber-100 font-semibold">tokio::net::{TcpListener, UdpSocket};</span></p><p class="text-[#ffd700] italic pt-0.5"><span class="text-[#fbbf24] mr-2">03</span>// [CyberSecTools] Core packet inspection &amp; threat mitigation</p><p class="text-[#fbbf24]"><span class="text-[#fbbf24] mr-2">04</span><span class="text-[#ffd700] font-bold">pub struct</span> <span class="text-white font-semibold">SecurityEngine</span> {</p><p class="pl-4 text-amber-200"><span class="text-[#ca8a04] mr-2">05</span>telemetry_bus: <span class="text-[#ffd700]">Arc&lt;RwLock&lt;EventStream&gt;&gt;</span>,</p><p class="pl-4 text-amber-200"><span class="text-[#ca8a04] mr-2">06</span>active_rules: <span class="text-[#ffd700]">BTreeMap&lt;RuleId, FirewallPolicy&gt;</span>,</p><p class="text-[#fbbf24]"><span class="text-[#fbbf24] mr-2">07</span>}</p><p class="text-[#fbbf24] pt-0.5"><span class="text-[#fbbf24] mr-2">08</span><span class="text-[#ffd700] font-bold">impl</span> <span class="text-white font-semibold">SecurityEngine</span> {</p><p class="pl-4 text-amber-300"><span class="text-[#ca8a04] mr-2">09</span><span class="text-[#ffd700] font-bold">pub async fn</span> <span class="text-white font-semibold">inspect_inbound_stream</span>(&amp;self, stream: &amp;mut RawFrame) -&gt; Result&lt;ThreatVerdict&gt; {</p><p class="pl-8 text-amber-200"><span class="text-[#ca8a04] mr-2">10</span>let signature_hash = sha256::digest(stream.payload());</p><p class="pl-8 text-amber-300 font-semibold"><span class="text-[#ca8a04] mr-2">11</span>if self.is_blacklisted(&amp;signature_hash).await {</p><p class="pl-12 text-[#ff8f5a]"><span class="text-[#ca8a04] mr-2">12</span>self.drop_packet(stream.id, DropReason::MaliciousPayload);</p><p class="pl-12 text-[#ffd700] font-bold"><span class="text-[#ca8a04] mr-2">13</span>return Ok(ThreatVerdict::Blocked);</p><p class="pl-8 text-amber-300"><span class="text-[#ca8a04] mr-2">14</span>}</p><p class="pl-8 text-amber-200"><span class="text-[#ca8a04] mr-2">15</span>let decrypted = self.crypto_engine.decrypt_frame(&amp;stream.nonce, stream.data)?;</p><p class="pl-8 text-[#ffd700] font-bold"><span class="text-[#ca8a04] mr-2">16</span>return Ok(ThreatVerdict::Clean(decrypted));</p><p class="pl-4 text-amber-300"><span class="text-[#ca8a04] mr-2">17</span>}</p><p class="text-[#fbbf24]"><span class="text-[#fbbf24] mr-2">18</span>}</p></div><div class="space-y-1 text-left opacity-90 hidden md:block"><p class="text-[#ffd700] italic"><span class="text-[#fbbf24] mr-2">42</span>// Real-time heuristic memory guard &amp; anomaly detector</p><p class="text-amber-300"><span class="text-[#fbbf24] mr-2">43</span><span class="text-[#ffd700] font-bold">async fn</span> <span class="text-white font-semibold">guard_process_memory</span>(pid: u32) -&gt; Result&lt;()&gt; {</p><p class="pl-4 text-amber-200"><span class="text-[#ca8a04] mr-2">44</span>let proc = ProcessHandle::attach(pid, SecurityAccess::MONITOR)?;</p><p class="pl-4 text-amber-200"><span class="text-[#ca8a04] mr-2">45</span>let mut scanner = MemoryHeuristics::new(HeuristicLevel::Paranoid);</p><p class="pl-4 text-[#ffd700] font-bold"><span class="text-[#ca8a04] mr-2">46</span>loop {</p><p class="pl-8 text-amber-300"><span class="text-[#ca8a04] mr-2">47</span>match scanner.scan_virtual_regions(&amp;proc).await {</p><p class="pl-12 text-[#ff8f5a]"><span class="text-[#ca8a04] mr-2">48</span>AnomalyDetected::ShellcodeInject(addr) =&gt; {</p><p class="pl-16 text-amber-200"><span class="text-[#ca8a04] mr-2">49</span>proc.suspend_threads().await?;</p><p class="pl-16 text-[#ffd700] font-semibold"><span class="text-[#ca8a04] mr-2">50</span>SecurityTelemetry::emit_alert(AlertLevel::Critical, addr);</p><p class="pl-12 text-[#ff8f5a]"><span class="text-[#ca8a04] mr-2">51</span>},</p><p class="pl-12 text-amber-200"><span class="text-[#ca8a04] mr-2">52</span>AnomalyDetected::None =&gt; tokio::time::sleep(Duration::from_millis(50)).await,</p><p class="pl-8 text-amber-300"><span class="text-[#ca8a04] mr-2">53</span>}</p><p class="pl-4 text-[#ffd700] font-bold"><span class="text-[#ca8a04] mr-2">54</span>}</p><p class="text-amber-300"><span class="text-[#fbbf24] mr-2">55</span>}</p></div></div></div>
+<!-- Radial Vignette Mask: asegura perfecto contraste en el centro sin desenfocar los costados -->
+<div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(12,14,19,0.65)_0%,rgba(12,14,19,0.15)_55%,rgba(12,14,19,0.75)_100%)] pointer-events-none z-0" style="background: radial-gradient(circle, rgba(12, 14, 19, 0.92) 0%, rgba(12, 14, 19, 0.7) 45%, rgba(12, 14, 19, 0.2) 100%);"></div>
+<div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-[#0c0e13] to-transparent pointer-events-none -z-10"></div>
+<div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#0c0e13] to-transparent pointer-events-none -z-10"></div>
+<!-- CONTENIDO HERO CENTRAL -->
+<div class="max-w-4xl mx-auto flex flex-col items-center text-center z-10 relative" style="backdrop-filter: blur(8px); background: radial-gradient(rgba(12, 14, 19, 0.85) 0%, rgba(12, 14, 19, 0.4) 65%, transparent 100%); padding: 2rem 1.5rem; border-radius: 1.5rem;">
+<h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white leading-[1.15] mb-6 drop-shadow-md">
+      CyberSecTools 
+      <span class="block mt-2 font-display font-bold text-2xl sm:text-3xl lg:text-4xl text-transparent bg-clip-text bg-gradient-to-r from-gold-light via-gold-primary to-amber-200">
+        Tu seguridad digital, en un solo lugar.
+      </span>
+</h1>
+<p class="font-sans text-base sm:text-lg text-titanium-light/90 max-w-2xl leading-relaxed mb-8 drop-shadow-sm font-medium">
+      Protege tus cuentas, dispositivos y redes con herramientas de ciberseguridad diseñadas para personas y empresas.
+    </p>
+<div class="flex flex-wrap items-center justify-center gap-4 w-full sm:w-auto mb-6">
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full font-display font-bold text-sm tracking-wide text-obsidian-950 bg-gradient-to-r from-gold-primary via-gold-light to-gold-primary hover:brightness-110 hover:scale-[1.02] active:scale-[0.98] shadow-gold-md transition-all duration-300" href="#planes">
+<span class="">Comenzar gratis</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full font-display font-semibold text-sm tracking-wide text-titanium-light bg-obsidian-800/90 hover:bg-obsidian-750 border border-white/10 hover:border-gold-primary/50 backdrop-blur-md transition-all duration-300" href="#planes">
+<span class="">Conocer los planes</span>
+</a>
+</div>
+</div>
+</section>
+<!-- SECCIÓN 2: PLATAFORMA / FUNCIONALIDADES PRINCIPALES (RESTORED 2X2 GRID COMPACT & CLEAN) -->
+<section class="w-full px-6 lg:px-8 py-24 bg-[#0c0e13] border-t border-b border-white/5 relative" id="plataforma">
+<!-- Glow ambiental sutil -->
+<div class="absolute top-1/2 left-0 w-80 h-80 bg-gold-primary/5 blur-[120px] pointer-events-none"></div>
+<div class="max-w-7xl mx-auto relative z-10">
+<div class="max-w-3xl mb-12">
+<div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-obsidian-800 border border-white/10 text-gold-light text-xs font-mono tracking-widest uppercase font-semibold mb-4">
+        FUNCIONALIDADES PRINCIPALES
+      </div>
+<h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-white tracking-tight mb-4">
+        Todo lo que necesitas para tu seguridad digital
+      </h2>
+<p class="font-sans text-base sm:text-lg text-titanium-muted leading-relaxed">
+        Herramientas de ciberseguridad reunidas en una sola plataforma.
+      </p>
+</div>
+<!-- 2x2 Responsive Grid with perfect padding, borders, and no layout cuts -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Block 1: Protección personal -->
+<div class="p-6 sm:p-7 rounded-xl bg-[#1a1b21]/90 border border-white/5 hover:border-amber-500/30 transition-all duration-300 group hover:shadow-gold-sm flex flex-col justify-between">
+<div class="flex items-center gap-4 mb-3">
+<div class="w-12 h-12 rounded-xl bg-[#111318] border border-gold-border/40 group-hover:border-gold-primary flex items-center justify-center text-gold-primary shadow-gold-sm transition-colors shrink-0">
+<span class="material-symbols-outlined text-[24px]">shield_person</span>
+</div>
+<h3 class="font-display font-bold text-xl text-white tracking-tight">Protección personal</h3>
+</div>
+<p class="font-sans text-sm text-titanium-muted leading-relaxed">
+          Generador y gestor de contraseñas, monitor de filtraciones y protección de navegación.
+        </p>
+</div>
+<!-- Block 2: Seguridad de dispositivos y redes -->
+<div class="p-6 sm:p-7 rounded-xl bg-[#1a1b21]/90 border border-white/5 hover:border-cyber-cyan/40 transition-all duration-300 group hover:shadow-cyan-sm flex flex-col justify-between">
+<div class="flex items-center gap-4 mb-3">
+<div class="w-12 h-12 rounded-xl bg-[#111318] border border-white/10 group-hover:border-cyber-cyan/60 flex items-center justify-center text-cyber-cyan transition-colors shrink-0">
+<span class="material-symbols-outlined text-[24px]">router</span>
+</div>
+<h3 class="font-display font-bold text-xl text-white tracking-tight">Seguridad de dispositivos y redes</h3>
+</div>
+<p class="font-sans text-sm text-titanium-muted leading-relaxed">
+          Verificador de seguridad de dispositivos, análisis de routers y detección de redes inseguras.
+        </p>
+</div>
+<!-- Block 3: Análisis y herramientas de seguridad -->
+<div class="p-6 sm:p-7 rounded-xl bg-[#1a1b21]/90 border border-white/5 hover:border-amber-500/30 transition-all duration-300 group hover:shadow-gold-sm flex flex-col justify-between">
+<div class="flex items-center gap-4 mb-3">
+<div class="w-12 h-12 rounded-xl bg-[#111318] border border-gold-border/40 group-hover:border-gold-primary flex items-center justify-center text-gold-primary shadow-gold-sm transition-colors shrink-0">
+<span class="material-symbols-outlined text-[24px]">radar</span>
+</div>
+<h3 class="font-display font-bold text-xl text-white tracking-tight">Análisis y herramientas de seguridad</h3>
+</div>
+<p class="font-sans text-sm text-titanium-muted leading-relaxed">
+          Escáner básico de vulnerabilidades, análisis de malware y herramientas de pentesting ético.
+        </p>
+</div>
+<!-- Block 4: Privacidad y aprendizaje -->
+<div class="p-6 sm:p-7 rounded-xl bg-[#1a1b21]/90 border border-white/5 hover:border-cyber-cyan/40 transition-all duration-300 group hover:shadow-cyan-sm flex flex-col justify-between">
+<div class="flex items-center gap-4 mb-3">
+<div class="w-12 h-12 rounded-xl bg-[#111318] border border-white/10 group-hover:border-cyber-cyan/60 flex items-center justify-center text-cyber-cyan transition-colors shrink-0">
+<span class="material-symbols-outlined text-[24px]">vpn_lock</span>
+</div>
+<h3 class="font-display font-bold text-xl text-white tracking-tight">Privacidad y aprendizaje</h3>
+</div>
+<p class="font-sans text-sm text-titanium-muted leading-relaxed">
+          VPN integrada y centro educativo de ciberseguridad.
+        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- SECCIÓN 3: PLANES Y PRECIOS -->
+<section class="w-full px-6 lg:px-8 py-24 bg-[#0c0e13] relative" id="planes">
+<div class="max-w-7xl mx-auto">
+<!-- Encabezado de la Sección -->
+<div class="text-center max-w-2xl mx-auto mb-16">
+<div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-obsidian-800 border border-white/10 text-gold-light text-xs font-mono tracking-widest uppercase font-semibold mb-4">
+      PRECIOS TRANSPARENTES
+    </div>
+<h2 class="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight mb-3">
+      Elige cómo quieres protegerte.
+    </h2>
+<p class="font-sans text-base text-titanium-muted">
+      Soluciones de ciberseguridad para usuarios individuales y empresas.
+    </p>
+</div>
+<!-- Grid de 4 Planes -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+<!-- Plan 1: CyberSecTools Free -->
+<div class="rounded-2xl p-7 bg-[#111318] border border-white/10 hover:border-white/20 transition-all flex flex-col justify-between">
+<div>
+<span class="font-mono text-xs uppercase tracking-wider text-titanium-dark font-semibold">Individual</span>
+<h3 class="font-display font-bold text-lg text-white mt-1">CyberSecTools Free</h3>
+<p class="font-sans text-xs text-titanium-muted mt-2 mb-6 min-h-[36px]">
+          Para usuarios individuales que desean mejorar su seguridad digital.
+        </p>
+<div class="mb-6 pb-6 border-b border-white/5">
+<span class="font-display font-extrabold text-3xl text-white">Gratis</span>
+<span class="block text-xs text-titanium-dark mt-1">Sin tarjeta de crédito</span>
+</div>
+<div class="mb-8">
+<p class="font-mono text-xs uppercase tracking-wider text-titanium-light font-semibold mb-3">Incluye:</p>
+<ul class="space-y-3 font-sans text-xs text-titanium-muted">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-gold-primary text-[16px] shrink-0 mt-0.5">check</span>
+<span class="">Herramientas esenciales de ciberseguridad</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-gold-primary text-[16px] shrink-0 mt-0.5">check</span>
+<span class="">Protección personal</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-gold-primary text-[16px] shrink-0 mt-0.5">check</span>
+<span class="">Gestión de contraseñas</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-gold-primary text-[16px] shrink-0 mt-0.5">check</span>
+<span class="">Acceso a recursos educativos</span>
+</li>
+</ul>
+</div>
+</div>
+<a class="w-full py-3 rounded-xl bg-obsidian-800 hover:bg-obsidian-750 text-titanium-light border border-white/10 font-display font-semibold text-xs tracking-wider uppercase text-center transition-all" href="#contacto">
+        Comenzar gratis
+      </a>
+</div>
+<!-- Plan 2: CyberSecBusiness Básico -->
+<div class="rounded-2xl p-7 bg-[#111318] border border-white/10 hover:border-white/20 transition-all flex flex-col justify-between">
+<div>
+<span class="font-mono text-xs uppercase tracking-wider text-cyber-cyan font-semibold">Equipo</span>
+<h3 class="font-display font-bold text-lg text-white mt-1">CyberSecBusiness Básico</h3>
+<p class="font-sans text-xs text-titanium-muted mt-2 mb-6 min-h-[36px]">
+          Herramientas de seguridad y administración para empresas.
+        </p>
+<div class="mb-6 pb-6 border-b border-white/5">
+<div class="flex items-baseline gap-1">
+<span class="font-display font-extrabold text-3xl text-white">$9</span>
+<span class="text-xs text-titanium-muted">/ usuario al mes</span>
+</div>
+<span class="block text-xs text-titanium-dark mt-1">Facturación flexible</span>
+</div>
+<div class="mb-8">
+<p class="font-mono text-xs uppercase tracking-wider text-titanium-light font-semibold mb-3">Incluye:</p>
+<ul class="space-y-3 font-sans text-xs text-titanium-muted">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-gold-primary text-[16px] shrink-0 mt-0.5">check</span>
+<span class="">Administración de usuarios</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-gold-primary text-[16px] shrink-0 mt-0.5">check</span>
+<span class="">Herramientas empresariales esenciales</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-gold-primary text-[16px] shrink-0 mt-0.5">check</span>
+<span class="">Gestión centralizada</span>
+</li>
+</ul>
+</div>
+</div>
+<a class="w-full py-3 rounded-xl bg-obsidian-800 hover:bg-obsidian-750 text-titanium-light border border-white/10 font-display font-semibold text-xs tracking-wider uppercase text-center transition-all" href="#contacto">
+        Elegir Business Básico
+      </a>
+</div>
+<!-- Plan 3: CyberSecBusiness Pro (DESTACADO EN ORO) -->
+<div class="rounded-2xl p-7 bg-gradient-to-b from-[#1a1b21] via-[#111318] to-[#0c0e13] border-2 border-gold-primary shadow-gold-md relative flex flex-col justify-between -translate-y-2 lg:-translate-y-3">
+<!-- Badge Recomendado / Más Popular -->
+<div class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-amber-600 via-gold-primary to-gold-light text-obsidian-950 font-mono text-[10px] font-extrabold uppercase tracking-widest shadow-gold-sm">
+        MÁS POPULAR
+      </div>
+<div>
+<span class="font-mono text-xs uppercase tracking-wider text-gold-light font-semibold">Organización</span>
+<h3 class="font-display font-bold text-lg text-white mt-1">CyberSecBusiness Pro</h3>
+<p class="font-sans text-xs text-titanium-muted mt-2 mb-6 min-h-[36px]">
+          Funcionalidades avanzadas para organizaciones que necesitan mayor control.
+        </p>
+<div class="mb-6 pb-6 border-b border-gold-border/40">
+<div class="flex items-baseline gap-1">
+<span class="font-display font-extrabold text-3xl text-gold-light">$15</span>
+<span class="text-xs text-titanium-muted">/ usuario al mes</span>
+</div>
+<span class="block text-xs text-gold-primary/80 mt-1">Garantía SLA de 99.9%</span>
+</div>
+<div class="mb-8">
+<p class="font-mono text-xs uppercase tracking-wider text-white font-semibold mb-3">Incluye:</p>
+<ul class="space-y-3 font-sans text-xs text-titanium-light">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-gold-primary text-[16px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Monitoreo corporativo</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-gold-primary text-[16px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Reportes avanzados</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-gold-primary text-[16px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Administración de seguridad</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-gold-primary text-[16px] shrink-0 mt-0.5">check_circle</span>
+<span class="">Soporte prioritario</span>
+</li>
+</ul>
+</div>
+</div>
+<a class="w-full py-3 rounded-xl bg-gradient-to-r from-gold-primary via-gold-light to-gold-primary hover:brightness-110 text-obsidian-950 font-display font-bold text-xs tracking-wider uppercase text-center transition-all shadow-gold-sm" href="#contacto">
+        Elegir Business Pro
+      </a>
+</div>
+<!-- Plan 4: Enterprise -->
+<div class="rounded-2xl p-7 bg-[#111318] border border-white/10 hover:border-white/20 transition-all flex flex-col justify-between">
+<div>
+<span class="font-mono text-xs uppercase tracking-wider text-titanium-dark font-semibold">Corporativo</span>
+<h3 class="font-display font-bold text-lg text-white mt-1">Enterprise</h3>
+<p class="font-sans text-xs text-titanium-muted mt-2 mb-6 min-h-[36px]">
+          Soluciones adaptadas a las necesidades de grandes organizaciones.
+        </p>
+<div class="mb-6 pb-6 border-b border-white/5">
+<span class="font-display font-extrabold text-2xl text-white">Personalizado</span>
+<span class="block text-xs text-titanium-dark mt-1">A la medida de tu infraestructura</span>
+</div>
+<div class="mb-8">
+<p class="font-mono text-xs uppercase tracking-wider text-titanium-light font-semibold mb-3">Incluye:</p>
+<ul class="space-y-3 font-sans text-xs text-titanium-muted">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-gold-primary text-[16px] shrink-0 mt-0.5">check</span>
+<span class="">Implementación a medida</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-gold-primary text-[16px] shrink-0 mt-0.5">check</span>
+<span class="">Políticas de seguridad corporativa</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-gold-primary text-[16px] shrink-0 mt-0.5">check</span>
+<span class="">SLA dedicado</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-gold-primary text-[16px] shrink-0 mt-0.5">check</span>
+<span class="">Asesoría técnica directa</span>
+</li>
+</ul>
+</div>
+</div>
+<a class="w-full py-3 rounded-xl bg-obsidian-800 hover:bg-obsidian-750 text-titanium-light border border-white/10 font-display font-semibold text-xs tracking-wider uppercase text-center transition-all" href="#contacto">
+        Contactar con ventas
+      </a>
+</div>
+</div>
+</div>
+</section>
+<!-- SECCIÓN 4: CONTACTO -->
+<section class="w-full px-6 lg:px-8 py-24 bg-[#0c0e13] border-t border-white/5 relative" id="contacto">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Columna Izquierda: Información de contacto -->
+<div class="lg:col-span-5">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-obsidian-800 border border-white/10 text-gold-light text-xs font-mono tracking-widest uppercase font-semibold mb-4">
+        ATENCIÓN ESPECIALIZADA
+      </div>
+<h2 class="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight mb-4">
+        Conectemos.
+      </h2>
+<p class="font-sans text-base text-titanium-muted mb-8 leading-relaxed">
+        ¿Quieres conocer más sobre CyberSecTools o encontrar una solución para tu empresa? Estamos aquí para ayudarte.
+      </p>
+<div class="space-y-4 mb-10">
+<div class="p-5 rounded-xl bg-[#1a1b21] border border-white/5 flex items-start gap-4 hover:border-amber-500/40 transition-colors">
+<span class="material-symbols-outlined text-gold-primary text-[24px] mt-0.5">mail</span>
+<div>
+<p class="font-mono text-[11px] text-titanium-dark uppercase tracking-wider font-semibold">Correos oficiales</p>
+<a class="font-sans text-sm text-white font-medium hover:text-gold-light transition-colors block mt-0.5" href="mailto:contacto@cybersectools.com">contacto@cybersectools.com</a>
+<a class="font-sans text-sm text-titanium-muted hover:text-gold-light transition-colors block" href="mailto:soporte@cybersectools.com">soporte@cybersectools.com</a>
+</div>
+</div>
+<div class="p-5 rounded-xl bg-[#1a1b21] border border-white/5 flex items-start gap-4 hover:border-cyber-cyan/40 transition-colors">
+<span class="material-symbols-outlined text-cyber-cyan text-[24px] mt-0.5">schedule</span>
+<div>
+<p class="font-mono text-[11px] text-titanium-dark uppercase tracking-wider font-semibold">Horario de atención &amp; SLA</p>
+<p class="font-sans text-sm text-white font-medium mt-0.5">Lunes a Viernes: 08:00 – 19:00 (CET)</p>
+<p class="font-sans text-xs text-titanium-muted mt-1">Compromiso de respuesta promedio en menos de 2 horas hábiles.</p>
+</div>
+</div>
+</div>
+<!-- Canales y Redes -->
+<div>
+<p class="font-mono text-xs uppercase tracking-wider text-titanium-dark font-semibold mb-3">Redes Profesionales</p>
+<div class="flex items-center gap-3">
+<a class="px-4 py-2 rounded-full bg-obsidian-800 hover:bg-obsidian-750 text-titanium-light hover:text-gold-light text-xs font-medium border border-white/10 transition-colors" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">
+            LinkedIn
+          </a>
+<a class="px-4 py-2 rounded-full bg-obsidian-800 hover:bg-obsidian-750 text-titanium-light hover:text-gold-light text-xs font-medium border border-white/10 transition-colors" href="https://twitter.com" rel="noopener noreferrer" target="_blank">
+            X / Twitter
+          </a>
+<a class="px-4 py-2 rounded-full bg-obsidian-800 hover:bg-obsidian-750 text-titanium-light hover:text-gold-light text-xs font-medium border border-white/10 transition-colors" href="https://github.com" rel="noopener noreferrer" target="_blank">
+            GitHub
+          </a>
+</div>
+</div>
+</div>
+<!-- Columna Derecha: Formulario Limpio Obsidian & Gold -->
+<div class="lg:col-span-7">
+<div class="p-8 sm:p-10 rounded-2xl bg-[#1a1b21]/90 border border-white/10 shadow-obsidian-card relative">
+<h3 class="font-display font-semibold text-2xl text-white mb-2">Envíanos un mensaje</h3>
+<p class="font-sans text-sm text-titanium-muted mb-8">Completa el formulario y un especialista en ciberseguridad se pondrá en contacto contigo.</p>
+<form class="space-y-6" id="contact-form" onsubmit="event.preventDefault(); document.getElementById('form-success').classList.remove('hidden');">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<!-- Nombre -->
+<div>
+<label class="block font-mono text-xs uppercase tracking-wider text-titanium-light font-medium mb-2" for="nombre">Nombre completo</label>
+<input class="w-full px-4 py-3 rounded-xl bg-[#0c0e13] border border-white/10 text-white text-sm placeholder:text-titanium-dark focus:outline-none focus:border-gold-primary focus:ring-1 focus:ring-gold-primary transition-all" id="nombre" name="nombre" placeholder="Ej. Ana Morales" required="" type="text">
+</div>
+<!-- Correo -->
+<div>
+<label class="block font-mono text-xs uppercase tracking-wider text-titanium-light font-medium mb-2" for="email">Correo electrónico</label>
+<input class="w-full px-4 py-3 rounded-xl bg-[#0c0e13] border border-white/10 text-white text-sm placeholder:text-titanium-dark focus:outline-none focus:border-gold-primary focus:ring-1 focus:ring-gold-primary transition-all" id="email" name="email" placeholder="ana@empresa.com" required="" type="email">
+</div>
+</div>
+<!-- Selector Tipo Consulta -->
+<div>
+<label class="block font-mono text-xs uppercase tracking-wider text-titanium-light font-medium mb-2" for="tipo_consulta">Tipo de consulta</label>
+<select class="w-full px-4 py-3 rounded-xl bg-[#0c0e13] border border-white/10 text-white text-sm focus:outline-none focus:border-gold-primary focus:ring-1 focus:ring-gold-primary transition-all" id="tipo_consulta" name="tipo_consulta">
+<option value="Información general">Información general</option>
+<option value="Planes empresariales">Planes empresariales</option>
+<option value="Soporte">Soporte</option>
+<option value="Alianzas comerciales">Alianzas comerciales</option>
+</select>
+</div>
+<!-- Mensaje -->
+<div>
+<label class="block font-mono text-xs uppercase tracking-wider text-titanium-light font-medium mb-2" for="mensaje">Mensaje</label>
+<textarea class="w-full px-4 py-3 rounded-xl bg-[#0c0e13] border border-white/10 text-white text-sm placeholder:text-titanium-dark focus:outline-none focus:border-gold-primary focus:ring-1 focus:ring-gold-primary transition-all" id="mensaje" name="mensaje" placeholder="Describe brevemente tus requerimientos o dudas de ciberseguridad..." required="" rows="4"></textarea>
+</div>
+<!-- Botón de Envío Oro -->
+<div>
+<button class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-gradient-to-r from-gold-primary via-gold-light to-gold-primary hover:brightness-110 text-obsidian-950 font-display font-bold text-xs uppercase tracking-wider transition-all shadow-gold-sm hover:shadow-gold-md flex items-center justify-center gap-2" type="submit">
+<span class="">Enviar mensaje</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</div>
+<!-- Mensaje de Éxito -->
+<div class="hidden p-4 rounded-xl bg-[#0c0e13] border border-gold-primary/50 text-gold-light text-xs font-sans flex items-center gap-3" id="form-success">
+<span class="material-symbols-outlined text-gold-primary text-[22px]">check_circle</span>
+<span class="">Gracias por tu mensaje. Un asesor técnico responderá en menos de 2 horas.</span>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- SECCIÓN 5: PIE DE PÁGINA / FOOTER -->
+<footer class="w-full bg-[#08090d] border-t border-white/5 py-16">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-14">
+<!-- Columna Marca -->
+<div class="md:col-span-1">
+<div class="h-10 mb-4 flex items-center">
+<img alt="CyberSecTools Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1We8CL09SIjKT_AvQak9G_0nl2BILDL8DrKKeXz9RazGUmS9RE7qQJoWy6MAuV1SmajdyMMW0Gs2hcVeGmn39Dt-zG_goJZOyAo3oTkMeywO4ZKiaG2dFjgeg8GjLIBPyXl4JB-7UcxMP-W0uAS1L1_yci54Um6yDgmQhydx4Au9SFsz7kmzF5T-n-h8iBxCMDxmDlLUXl66atRO_X5StfIrVIaV0xRxNlQwfTtG9I0eh6MA9kr_r9fgWwn">
+</div>
+<p class="font-sans text-xs text-titanium-muted leading-relaxed mb-4">
+        Plataforma avanzada de protección digital, telemetría perimetral y mitigación de brechas en tiempo real para entornos modernos.
+      </p>
+<span class="inline-block text-[11px] font-mono text-gold-primary">CyberSecTools — Tu seguridad digital, en un solo lugar.</span>
+</div>
+<!-- Columna 1: Plataforma -->
+<div>
+<h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold mb-4">Plataforma</h4>
+<ul class="space-y-2.5 font-sans text-xs text-titanium-muted">
+<li class=""><a class="hover:text-gold-light transition-colors" href="#plataforma">Protección Perimetral</a></li>
+<li class=""><a class="hover:text-gold-light transition-colors" href="#plataforma">Telemetría SecOps</a></li>
+<li class=""><a class="hover:text-gold-light transition-colors" href="#plataforma">Detección de Amenazas</a></li>
+<li class=""><a class="hover:text-gold-light transition-colors" href="#plataforma">Auditoría Continua</a></li>
+</ul>
+</div>
+<!-- Columna 2: Compañía -->
+<div>
+<h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold mb-4">Compañía</h4>
+<ul class="space-y-2.5 font-sans text-xs text-titanium-muted">
+<li class=""><a class="hover:text-gold-light transition-colors" href="#inicio">Acerca de</a></li>
+<li class=""><a class="hover:text-gold-light transition-colors" href="#plataforma">Seguridad y Cumplimiento</a></li>
+<li class=""><a class="hover:text-gold-light transition-colors" href="#planes">Planes Corporativos</a></li>
+<li class=""><a class="hover:text-gold-light transition-colors" href="#contacto">Contacto</a></li>
+</ul>
+</div>
+<!-- Columna 3: Legal & Certificación -->
+<div>
+<h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold mb-4">Legal &amp; Certificación</h4>
+<ul class="space-y-2.5 font-sans text-xs text-titanium-muted">
+<li class=""><a class="hover:text-gold-light transition-colors" href="#">Términos de Servicio</a></li>
+<li class=""><a class="hover:text-gold-light transition-colors" href="#">Política de Privacidad</a></li>
+<li class=""><a class="hover:text-gold-light transition-colors" href="#">SLA &amp; Disponibilidad</a></li>
+<li class=""><a class="hover:text-gold-light transition-colors" href="#">Reporte de Vulnerabilidad</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-white/5 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-titanium-dark">
+<p class="">© 2025 CyberSecTools Inc. Todos los derechos reservados.</p>
+<p class="font-mono text-[11px]">Arquitectura de Seguridad Zero-Trust y Resiliencia Digital.</p>
+</div>
+</div>
+</footer>
+
+
+</body></html>
