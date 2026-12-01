@@ -1,0 +1,199 @@
+<!DOCTYPE html><html class="dark scroll-smooth" lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Arte Transitorio — Del desecho a la creación</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        background-color: #0c0e13;
+      }
+      body {
+        overscroll-behavior: none;
+      }
+    }
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-container-lowest": "#0c0e13",
+            "background": "#0c0e13",
+            "surface": "#111318",
+            "surface-container-low": "#181a20",
+            "surface-container": "#1e2128",
+            "surface-container-high": "#282a32",
+            "surface-bright": "#333640",
+            "primary": "#f2ca50",
+            "primary-container": "#d4af37",
+            "gold-accent": "#ffd700",
+            "amber-accent": "#f59e0b",
+            "on-surface": "#e2e2e9",
+            "on-surface-variant": "#9ba1b0",
+            "outline": "#3a3c46",
+            "outline-variant": "#262832"
+          },
+          fontFamily: {
+            sans: ["Inter", "sans-serif"],
+            display: ["Plus Jakarta Sans", "sans-serif"]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#0c0e13] font-sans text-on-surface antialiased selection:bg-primary-container/30 selection:text-primary">
+<!-- 1. NAVEGACIÓN SUPERIOR -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-[#0c0e13]/80 backdrop-blur-xl border-b border-white/[0.06]">
+<div class="max-w-7xl mx-auto h-20 px-6 sm:px-8 flex items-center justify-between gap-6">
+<a class="flex items-center gap-3.5 group" href="#hero">
+<div class="w-9 h-9 rounded-lg bg-surface-container-low border border-primary/30 flex items-center justify-center p-1.5 shadow-[0_0_12px_rgba(212,175,55,0.15)] group-hover:border-primary transition-all">
+<svg class="w-full h-full" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 28C12 19.1634 19.1634 12 28 12C36.8366 12 40 18 36 24C32 30 20 34 16 38" stroke="#D4AF37" stroke-linecap="round" stroke-width="3"></path>
+<circle cx="28" cy="18" fill="#F59E0B" r="3.5"></circle>
+<path d="M14 36L34 14" stroke="#FFD700" stroke-linecap="round" stroke-width="2.5"></path>
+</svg>
+</div>
+<div class="flex flex-col">
+<span class="font-display font-bold text-white text-base tracking-tight leading-none group-hover:text-primary transition-colors">Arte Transitorio</span>
+<span class="text-[10px] font-medium tracking-[0.2em] text-primary/80 uppercase mt-1 leading-none">Heredia • Costa Rica</span>
+</div>
+</a>
+<!-- Enlaces de navegación minimalistas -->
+<nav class="hidden md:flex items-center gap-8 text-[13px] font-medium text-on-surface-variant">
+<a class="hover:text-primary transition-colors text-white" href="#hero">Inicio</a>
+
+<a class="hover:text-primary transition-colors" href="#nuestro-enfoque">Nuestro enfoque</a>
+<a class="hover:text-primary transition-colors" href="#proposito">Propósito</a>
+</nav>
+<!-- Botón CTA en dorado -->
+
+</div>
+</header>
+<main class="w-full pt-20">
+<!-- 2. SECCIÓN 1: PORTADA (HERO) -->
+<section class="relative w-full overflow-hidden bg-[#0c0e13] pt-14 md:pt-24 border-b border-white/[0.05] pb-12" id="hero">
+<!-- Luces ambientales doradas y obsidiana profunda -->
+<div class="pointer-events-none absolute top-12 left-1/2 -translate-x-1/2 w-[720px] h-[500px] bg-gradient-to-b from-primary/15 via-amber-accent/5 to-transparent rounded-full blur-[140px] -z-10"></div>
+<div class="pointer-events-none absolute top-1/2 -right-40 w-[420px] h-[420px] bg-primary/5 rounded-full blur-[120px] -z-10"></div>
+<div class="max-w-6xl mx-auto px-6 sm:px-8 flex flex-col items-center text-center">
+<!-- Badge superior con píldora dorada -->
+
+<!-- Título principal verbatim -->
+<h1 class="font-display text-4xl sm:text-6xl md:text-7xl font-extrabold text-white tracking-tight leading-[1.08] max-w-4xl">
+          Del desecho a la creación.
+        </h1>
+<!-- Subtítulo verbatim -->
+<p class="font-display text-lg sm:text-xl md:text-2xl text-primary/90 font-medium max-w-3xl mt-6 leading-relaxed">
+          El arte, la música y la creatividad como nuevas formas de transformar nuestro entorno.
+        </p>
+<!-- Breve introducción verbatim -->
+<p class="text-sm sm:text-base text-on-surface-variant max-w-2xl mt-4 leading-relaxed font-normal">
+          Una iniciativa comunitaria que conecta la creatividad, la reutilización de materiales y la conciencia ambiental.
+        </p>
+<!-- Botones de acción estilo CyberSecTools -->
+
+<!-- Fotografía de instrumentos artesanales de alta calidad con halo dorado suave -->
+
+</div>
+</section>
+<!-- 3. SECCIÓN 2: SOBRE EL PROYECTO -->
+
+<!-- 4. SECCIÓN 3: NUESTRO ENFOQUE -->
+<section class="relative w-full py-24 md:py-32 bg-[#0c0e13] border-b border-white/[0.05]" id="nuestro-enfoque">
+<div class="max-w-6xl mx-auto px-6 sm:px-8">
+<div class="flex flex-col items-center text-center mb-16 sm:mb-20">
+<!-- Etiqueta sutil dorada -->
+
+<!-- Título verbatim -->
+<h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight">
+            Tres ideas, un mismo propósito.
+          </h2>
+</div>
+<!-- 3 Columnas refinadas y sobrias estilo CyberSecTools -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+<!-- Concepto 1: REUTILIZAR -->
+<div class="relative group flex flex-col p-8 sm:p-9 rounded-xl bg-surface-container-low/60 border border-outline-variant hover:border-primary/50 transition-all duration-300">
+
+<h3 class="font-display text-xl font-bold text-white tracking-wide mb-3">
+              REUTILIZAR
+            </h3>
+<p class="text-sm sm:text-base text-on-surface-variant leading-relaxed">
+              descubrir nuevas posibilidades en materiales que normalmente descartamos.
+            </p>
+</div>
+<!-- Concepto 2: CREAR -->
+<div class="relative group flex flex-col p-8 sm:p-9 rounded-xl bg-surface-container-low/60 border border-outline-variant hover:border-primary/50 transition-all duration-300">
+
+<h3 class="font-display text-xl font-bold text-white tracking-wide mb-3">
+              CREAR
+            </h3>
+<p class="text-sm sm:text-base text-on-surface-variant leading-relaxed">
+              transformar esos materiales en instrumentos musicales y expresiones artísticas.
+            </p>
+</div>
+<!-- Concepto 3: COMPARTIR -->
+<div class="relative group flex flex-col p-8 sm:p-9 rounded-xl bg-surface-container-low/60 border border-outline-variant hover:border-primary/50 transition-all duration-300">
+
+<h3 class="font-display text-xl font-bold text-white tracking-wide mb-3">
+              COMPARTIR
+            </h3>
+<p class="text-sm sm:text-base text-on-surface-variant leading-relaxed">
+              acercar el arte y el aprendizaje ambiental a nuestra comunidad.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. SECCIÓN 4: PROPÓSITO -->
+<section class="relative w-full py-24 md:py-32 bg-[#111318]" id="proposito">
+<div class="max-w-5xl mx-auto px-6 sm:px-8 text-center flex flex-col items-center">
+<!-- Etiqueta sutil dorada -->
+
+<!-- Título verbatim -->
+<h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight max-w-3xl leading-tight">
+          El arte como herramienta de transformación.
+        </h2>
+<!-- Texto verbatim -->
+<p class="text-base sm:text-lg md:text-xl text-on-surface-variant max-w-3xl mt-6 leading-relaxed font-normal">
+          Promover una relación más consciente con nuestro entorno, demostrando que la creatividad puede convertirse en una herramienta para aprender, expresarnos y construir comunidad.
+        </p>
+<!-- Referencia sobria al ODS 13 -->
+<div class="mt-12 flex flex-col items-center gap-6"><div class="w-full max-w-4xl mx-auto pt-6 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-6 px-4"><div class="flex items-center gap-4 text-left"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHD0IOu_vy4ezjYI5M7J-yb458ozFAJeoZGqQC35_UPnw2tvY9nlaiWuFHhDH7Mb1Ua4EaQaLczwAbLLmz_u7FZaA0htLiO97kXkHRdiF8Olu-85Ig2tQTfTYYjlfkncP_ToKOYRGljQchJprTtj2dpa7QMArAfMOMecRVqUitJ5ViZNeXfxYltiwCUlagYvpqoqtiR1ZiOLZ5h-eo6N1jAgbX11fOvzePge4ra-CLizl2i1m8lKzBow" alt="ODS 13: Acción por el Clima" class="h-12 w-auto rounded object-contain border border-white/10"><div class="flex flex-col"><span class="text-[11px] font-display font-medium tracking-wider text-primary/80 uppercase">Desarrollo Sostenible</span><span class="text-sm font-display text-white font-medium">Alineado con el ODS 13: Acción por el clima</span></div></div><div class="h-8 w-px bg-white/10 hidden sm:block"></div><div class="flex items-center gap-4 text-left"><div class="flex flex-col sm:text-right"><span class="text-[11px] font-display font-medium tracking-wider text-on-surface-variant uppercase">Proceso de selección</span><span class="text-sm font-display text-white font-medium">Evaluado por UWC Costa Rica — Comité Nacional</span></div><div class="px-3 py-1.5 rounded-lg bg-white/[0.95] shadow-sm flex items-center justify-center"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjaD7ZFGg7WCP3XfS3jgfJ0btSTkTrU7P4qF3cvUbSy31FRqx_zlTNehN3w9WBwMeSjS1P5r_XgMw8z9Y_xtfiMB-qQ2o8MZ0ZwuGLJgMg7uUfcguRrbJgJiuK5Bm8oRls8ehA8z3bYjZMkRMeYtwtEZW8TpdejPgk0SwuvuUvwnDxg-otyna5jnatwGpn07k2KqPiOxzgZCMcB6HmyRX44_0JyYfJIMjZxjJJ7bbnBMNyDFFqjGxWiw" alt="UWC Costa Rica Comité Nacional" class="h-7 w-auto object-contain"></div></div></div></div>
+</div>
+</section>
+</main>
+<!-- 6. FOOTER -->
+<footer class="w-full bg-[#0c0e13] py-12 border-t border-white/[0.06]">
+<div class="max-w-6xl mx-auto px-6 sm:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+<div class="flex flex-col gap-1">
+<span class="font-display font-bold text-white text-base tracking-tight">Arte Transitorio - Diseñado, Programado y Elaborado por Andrés Chavarría</span>
+<p class="text-xs text-on-surface-variant">
+          © 2026 Arte Transitorio. Tures, Santo Domingo de Heredia, Costa Rica.
+        </p>
+</div>
+<!-- Enlaces discretos a las secciones -->
+<nav class="flex flex-wrap items-center justify-center gap-6 text-xs text-on-surface-variant">
+<a class="hover:text-primary transition-colors" href="#hero">Inicio</a>
+<a class="hover:text-primary transition-colors" href="#sobre-el-proyecto">Sobre el proyecto</a>
+<a class="hover:text-primary transition-colors" href="#nuestro-enfoque">Nuestro enfoque</a>
+<a class="hover:text-primary transition-colors" href="#proposito">Propósito</a>
+</nav>
+</div>
+</footer>
+
+
+
+
+</body></html>
